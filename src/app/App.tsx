@@ -1,11 +1,11 @@
 import { RouterProvider } from 'react-router';
 import { router } from './routes.tsx';
-import { LanguageProvider } from './context/LanguageContext';
+import { CartProvider } from './context/CartContext.tsx';
 
 export default function App() {
   return (
-    <LanguageProvider>
+    <CartProvider>
       <RouterProvider router={router} />
-    </LanguageProvider>
+    </CartProvider>
   );
 }
